@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Learners Daycare — Practice Website</title>
+<meta name="description" content="Practice daycare and kindergarten website with program filtering, a sample fee calculator and tour booking validation.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#">🌈 Little Learners</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#programs">Programs</a><a href="#calculator">Fee Calculator</a>
+    <a href="#tour">Book a Tour</a><a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <p class="eyebrow">Sample / practice website — not a real business</p>
+    <h1>A warm, playful start for curious little minds.</h1>
+    <p>Safe classrooms, caring teachers and learning through play for children aged 1 to 6 years.</p>
+    <a class="btn" href="#tour">Book a Sample Tour</a>
+    <a class="btn btn-ghost" href="#programs">Explore Programs</a>
+  </div>
+  <div class="hero-card" aria-hidden="true">
+    <div class="bubble b1">ABC</div><div class="bubble b2">123</div>
+    <div class="bubble b3">🎨</div><div class="bubble b4">🧸</div>
+  </div>
+</section>
+
+<section id="programs" class="section">
+  <h2>Our Programs</h2>
+  <p class="sub">Filter sample programs by your child's age group.</p>
+  <div class="filters" role="group" aria-label="Filter by age">
+    <button class="filter active" data-age="all">All ages</button>
+    <button class="filter" data-age="toddler">1–2 years</button>
+    <button class="filter" data-age="preschool">3–4 years</button>
+    <button class="filter" data-age="kindergarten">5–6 years</button>
+  </div>
+  <div class="grid" id="programGrid"></div>
+  <p class="empty" id="emptyMsg" hidden>No sample programs match this age group yet.</p>
+</section>
+
+<section id="calculator" class="section alt">
+  <h2>Sample Monthly Fee Calculator</h2>
+  <p class="sub">Practice prices only — for demonstration, not a real quote.</p>
+  <form class="card" id="feeForm">
+    <label>Program
+      <select id="feeProgram">
+        <option value="18000">Toddler Playgroup — PKR 18,000 / month (5 days)</option>
+        <option value="22000">Preschool Discovery — PKR 22,000 / month (5 days)</option>
+        <option value="26000">Kindergarten Ready — PKR 26,000 / month (5 days)</option>
+      </select>
+    </label>
+    <label>Days per week
+      <select id="feeDays"><option value="3">3 days</option><option value="4">4 days</option><option value="5" selected>5 days</option></select>
+    </label>
+    <label class="check"><input type="checkbox" id="feeMeals"> Add sample meals plan (+ PKR 4,000 / month)</label>
+    <label class="check"><input type="checkbox" id="feeSibling"> Sibling discount (−10%)</label>
+    <button class="btn" type="submit">Calculate Sample Fee</button>
+    <p class="result" id="feeResult" aria-live="polite"></p>
+  </form>
+</section>
+
+<section id="tour" class="section">
+  <h2>Book a Sample Tour</h2>
+  <form class="card" id="tourForm" novalidate>
+    <label>Parent name <input id="tourName" type="text" placeholder="Your name" required></label>
+    <label>Phone <input id="tourPhone" type="tel" placeholder="03XX-XXXXXXX" required></label>
+    <label>Child's age (years) <input id="tourAge" type="number" min="1" max="6" required></label>
+    <label>Preferred date <input id="tourDate" type="date" required></label>
+    <button class="btn" type="submit">Request Tour</button>
+    <p class="result" id="tourResult" aria-live="polite"></p>
+  </form>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><button class="faq-q">What ages do you accept?</button><div class="faq-a"><p>Sample answer: children from 1 to 6 years, grouped by age and stage.</p></div></div>
+  <div class="faq-item"><button class="faq-q">Are meals included?</button><div class="faq-a"><p>Sample answer: an optional meals plan can be added in the calculator above.</p></div></div>
+  <div class="faq-item"><button class="faq-q">Can I visit before enrolling?</button><div class="faq-a"><p>Sample answer: yes, use the tour form above to request a visit.</p></div></div>
+</section>
+
+<footer><p>Little Learners Daycare — sample practice website. All names, prices and details are fictional.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
